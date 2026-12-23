@@ -320,7 +320,7 @@ export default function App(): React.JSX.Element {
         ...styles.parent,
       }}
     >
-      <StatusBar translucent backgroundColor="#3d527f" style="light" />
+      <StatusBar style="light" />
       <SafeAreaView style={styles.safeArea} edges={["top", "left", "right"]}>
         <Text style={styles.header}>SessionStorage Demo</Text>
 
